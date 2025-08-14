@@ -110,7 +110,7 @@ function App() {
         <div className="social-links">
           <a className="btn-secondary" href="mailto:syavinaindri21@gmail.com" target="_blank">Email</a>
           <a className="btn-secondary" href="https://www.instagram.com/syavinaasy/" target="_blank">Instagram</a>
-          <a className="btn-secondary" href="https://wa.me/6289658539010" target="_blank">WhatsApp</a>
+          <a className="btn-secondary" href="https://wa.me/6285732393841" target="_blank">WhatsApp</a>
         </div>
       </section>
 
